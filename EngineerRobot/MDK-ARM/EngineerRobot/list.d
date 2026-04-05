@@ -1,0 +1,12 @@
+engineerrobot\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/list.c
+engineerrobot\list.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+engineerrobot\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+engineerrobot\list.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+engineerrobot\list.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+engineerrobot\list.o: ../Core/Inc/FreeRTOSConfig.h
+engineerrobot\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+engineerrobot\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+engineerrobot\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+engineerrobot\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+engineerrobot\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+engineerrobot\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

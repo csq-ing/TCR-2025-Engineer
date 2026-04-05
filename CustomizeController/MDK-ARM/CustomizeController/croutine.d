@@ -1,0 +1,14 @@
+customizecontroller\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/croutine.c
+customizecontroller\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+customizecontroller\croutine.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+customizecontroller\croutine.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+customizecontroller\croutine.o: ../Core/Inc/FreeRTOSConfig.h
+customizecontroller\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+customizecontroller\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+customizecontroller\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+customizecontroller\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+customizecontroller\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+customizecontroller\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+customizecontroller\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+customizecontroller\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h
+customizecontroller\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

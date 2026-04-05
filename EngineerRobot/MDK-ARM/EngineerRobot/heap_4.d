@@ -1,0 +1,13 @@
+engineerrobot\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
+engineerrobot\heap_4.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+engineerrobot\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+engineerrobot\heap_4.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+engineerrobot\heap_4.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+engineerrobot\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+engineerrobot\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+engineerrobot\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+engineerrobot\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+engineerrobot\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+engineerrobot\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+engineerrobot\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+engineerrobot\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

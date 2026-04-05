@@ -1,0 +1,15 @@
+engineerrobotvice\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/queue.c
+engineerrobotvice\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+engineerrobotvice\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+engineerrobotvice\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+engineerrobotvice\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+engineerrobotvice\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+engineerrobotvice\queue.o: ../Core/Inc/FreeRTOSConfig.h
+engineerrobotvice\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+engineerrobotvice\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+engineerrobotvice\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+engineerrobotvice\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+engineerrobotvice\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+engineerrobotvice\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+engineerrobotvice\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+engineerrobotvice\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h

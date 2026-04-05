@@ -1,0 +1,16 @@
+engineerrobotvice\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/tasks.c
+engineerrobotvice\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+engineerrobotvice\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+engineerrobotvice\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+engineerrobotvice\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+engineerrobotvice\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+engineerrobotvice\tasks.o: ../Core/Inc/FreeRTOSConfig.h
+engineerrobotvice\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+engineerrobotvice\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+engineerrobotvice\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+engineerrobotvice\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+engineerrobotvice\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+engineerrobotvice\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+engineerrobotvice\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+engineerrobotvice\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+engineerrobotvice\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/stack_macros.h

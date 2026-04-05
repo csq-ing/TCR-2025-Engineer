@@ -1,0 +1,15 @@
+engineerrobotvice\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/event_groups.c
+engineerrobotvice\event_groups.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+engineerrobotvice\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+engineerrobotvice\event_groups.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+engineerrobotvice\event_groups.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+engineerrobotvice\event_groups.o: ../Core/Inc/FreeRTOSConfig.h
+engineerrobotvice\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+engineerrobotvice\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+engineerrobotvice\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+engineerrobotvice\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+engineerrobotvice\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+engineerrobotvice\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+engineerrobotvice\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+engineerrobotvice\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+engineerrobotvice\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h
